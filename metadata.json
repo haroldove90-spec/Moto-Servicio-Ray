@@ -1,0 +1,6 @@
+{
+  "name": "Moto Servicio Ray 27",
+  "description": "Dashboard de gestión integral para taller mecánico, venta de refacciones y motocicletas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
